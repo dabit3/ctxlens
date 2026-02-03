@@ -1,0 +1,42 @@
+{
+  "name": "ctxlens",
+  "version": "1.0.0",
+  "description": "Context Window Analyzer - Understand what fills your LLM context window",
+  "main": "lib/analyzer.js",
+  "bin": {
+    "ctxlens": "./bin/ctxlens.js"
+  },
+  "scripts": {
+    "test": "node bin/ctxlens.js --help"
+  },
+  "keywords": [
+    "llm",
+    "context-window",
+    "token-counter",
+    "ai",
+    "gpt",
+    "claude",
+    "openai",
+    "anthropic",
+    "mcp",
+    "developer-tools",
+    "context-engineering"
+  ],
+  "author": "dabit3",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dabit3/ctxlens"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "glob": "^11.0.0",
+    "ora": "^5.4.1",
+    "tiktoken": "^1.0.18"
+  }
+}
